@@ -27,9 +27,12 @@
         }
         
         header {
-            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            background: linear-gradient(135deg, var(--primary), var(--secondary)), 
+                        url('https://images.unsplash.com/photo-1677442135136-760c813a743d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80');
+            background-size: cover;
+            background-blend-mode: multiply;
             color: white;
-            padding: 2rem 0;
+            padding: 4rem 0;
             text-align: center;
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
         }
@@ -44,6 +47,7 @@
         h1 {
             font-size: 2.5rem;
             margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
         }
         
         h2 {
@@ -63,6 +67,10 @@
             margin: 2rem 0;
             box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
             border-left: 5px solid var(--accent);
+            background-image: url('https://cdn-icons-png.flaticon.com/512/2103/2103633.png');
+            background-repeat: no-repeat;
+            background-position: right 20px center;
+            background-size: 80px;
         }
         
         .cta-button {
@@ -80,6 +88,7 @@
         .cta-button:hover {
             background-color: var(--secondary);
             transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
         }
         
         .features {
@@ -95,10 +104,50 @@
             padding: 1.5rem;
             box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
             transition: transform 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            min-height: 300px;
+        }
+        
+        .feature-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: var(--accent);
+        }
+        
+        .feature-card:nth-child(1) {
+            background-image: url('https://images.unsplash.com/photo-1573164713988-8665fc963095?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1469&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .feature-card:nth-child(2) {
+            background-image: url('https://images.unsplash.com/photo-1518770660439-4636190af475?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .feature-card:nth-child(3) {
+            background-image: url('https://images.unsplash.com/photo-1523961131990-5ea7c61b2107?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1374&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .feature-card-content {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 1.5rem;
+            border-radius: 6px;
+            position: relative;
+            z-index: 1;
         }
         
         .feature-card:hover {
             transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
         }
         
         .feature-card h3 {
@@ -112,6 +161,11 @@
             text-align: center;
             padding: 2rem 0;
             margin-top: 2rem;
+            background-image: url('https://cdn-icons-png.flaticon.com/512/2103/2103633.png');
+            background-repeat: no-repeat;
+            background-position: 20px center;
+            background-size: 60px;
+            opacity: 0.9;
         }
         
         .mission-builder {
@@ -120,6 +174,10 @@
             border-radius: 8px;
             box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
             margin: 2rem 0;
+            background-image: url('https://cdn-icons-png.flaticon.com/512/2491/2491935.png');
+            background-repeat: no-repeat;
+            background-position: right 20px bottom 20px;
+            background-size: 100px;
         }
         
         textarea, input {
@@ -136,6 +194,22 @@
             border-radius: 4px;
             margin-top: 1rem;
             border-left: 3px solid var(--accent);
+            background-image: url('https://cdn-icons-png.flaticon.com/512/4712/4712035.png');
+            background-repeat: no-repeat;
+            background-position: right 10px center;
+            background-size: 50px;
+        }
+        
+        .ai-illustration {
+            text-align: center;
+            margin: 2rem 0;
+        }
+        
+        .ai-illustration img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
         }
     </style>
 </head>
@@ -153,6 +227,10 @@
             <h2>Por que uma Missão em IA?</h2>
             <p>A Inteligência Artificial está transformando nosso mundo em uma velocidade sem precedentes. Ter uma missão clara nos ajuda a direcionar essa tecnologia poderosa para o benefício da humanidade, garantindo que seja desenvolvida e implementada de forma ética, justa e transparente.</p>
             
+            <div class="ai-illustration">
+                <img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=765&q=80" alt="Representação visual de inteligência artificial">
+            </div>
+            
             <div class="mission-statement">
                 <h3>Nossa Missão Exemplo</h3>
                 <p>"Desenvolver sistemas de Inteligência Artificial que amplifiquem o potencial humano, respeitem a privacidade individual e promovam a equidade, enquanto abordamos os maiores desafios da sociedade com soluções inovadoras e responsáveis."</p>
@@ -161,20 +239,30 @@
         
         <section class="features">
             <div class="feature-card">
-                <h3>Ética na IA</h3>
-                <p>Garantir que os sistemas de IA sejam desenvolvidos com princípios éticos claros, evitando vieses e protegendo os direitos humanos.</p>
+                <div class="feature-card-content">
+                    <h3>Ética na IA</h3>
+                    <p>Garantir que os sistemas de IA sejam desenvolvidos com princípios éticos claros, evitando vieses e protegendo os direitos humanos.</p>
+                </div>
             </div>
             
             <div class="feature-card">
-                <h3>Inovação Responsável</h3>
-                <p>Promover avanços tecnológicos que resolvam problemas reais, sem criar novos desafios sociais ou ambientais.</p>
+                <div class="feature-card-content">
+                    <h3>Inovação Responsável</h3>
+                    <p>Promover avanços tecnológicos que resolvam problemas reais, sem criar novos desafios sociais ou ambientais.</p>
+                </div>
             </div>
             
             <div class="feature-card">
-                <h3>Educação e Inclusão</h3>
-                <p>Democratizar o acesso ao conhecimento sobre IA, capacitando pessoas de todas as origens a participar desta revolução tecnológica.</p>
+                <div class="feature-card-content">
+                    <h3>Educação e Inclusão</h3>
+                    <p>Democratizar o acesso ao conhecimento sobre IA, capacitando pessoas de todas as origens a participar desta revolução tecnológica.</p>
+                </div>
             </div>
         </section>
+        
+        <div class="ai-illustration">
+            <img src="https://images.unsplash.com/photo-1573164713714-d95e436ab8d6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1469&q=80" alt="Pessoas colaborando com tecnologia">
+        </div>
         
         <section id="mission-builder" class="mission-builder">
             <h2>Construa Sua Própria Missão em IA</h2>
