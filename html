@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Missão IA - Construindo o Futuro com Inteligência Artificial</title>
+    <style>
+        :root {
+            --primary: #4a6fa5;
+            --secondary: #166088;
+            --accent: #4fc3f7;
+            --dark: #0a1128;
+            --light: #f8f9fa;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: var(--light);
+            color: var(--dark);
+            line-height: 1.6;
+        }
+        
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        
+        .container {
+            width: 85%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem 0;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        h2 {
+            color: var(--secondary);
+            margin: 1.5rem 0;
+            font-size: 1.8rem;
+        }
+        
+        p {
+            margin-bottom: 1rem;
+        }
+        
+        .mission-statement {
+            background-color: white;
+            border-radius: 8px;
+            padding: 2rem;
+            margin: 2rem 0;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            border-left: 5px solid var(--accent);
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background-color: var(--accent);
+            color: white;
+            padding: 0.8rem 1.5rem;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            margin: 1rem 0;
+        }
+        
+        .cta-button:hover {
+            background-color: var(--secondary);
+            transform: translateY(-2px);
+        }
+        
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+        
+        .feature-card {
+            background-color: white;
+            border-radius: 8px;
+            padding: 1.5rem;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .feature-card h3 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+        
+        footer {
+            background-color: var(--dark);
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 2rem;
+        }
+        
+        .mission-builder {
+            background-color: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            margin: 2rem 0;
+        }
+        
+        textarea, input {
+            width: 100%;
+            padding: 0.8rem;
+            margin: 0.5rem 0 1rem;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+        
+        .generated-mission {
+            background-color: #f0f8ff;
+            padding: 1.5rem;
+            border-radius: 4px;
+            margin-top: 1rem;
+            border-left: 3px solid var(--accent);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Criando uma Missão sobre Inteligência Artificial</h1>
+            <p>Junte-se a nós para moldar o futuro ético e inovador da IA</p>
+            <a href="#mission-builder" class="cta-button">Crie Sua Missão</a>
+        </div>
+    </header>
+    
+    <main class="container">
+        <section>
+            <h2>Por que uma Missão em IA?</h2>
+            <p>A Inteligência Artificial está transformando nosso mundo em uma velocidade sem precedentes. Ter uma missão clara nos ajuda a direcionar essa tecnologia poderosa para o benefício da humanidade, garantindo que seja desenvolvida e implementada de forma ética, justa e transparente.</p>
+            
+            <div class="mission-statement">
+                <h3>Nossa Missão Exemplo</h3>
+                <p>"Desenvolver sistemas de Inteligência Artificial que amplifiquem o potencial humano, respeitem a privacidade individual e promovam a equidade, enquanto abordamos os maiores desafios da sociedade com soluções inovadoras e responsáveis."</p>
+            </div>
+        </section>
+        
+        <section class="features">
+            <div class="feature-card">
+                <h3>Ética na IA</h3>
+                <p>Garantir que os sistemas de IA sejam desenvolvidos com princípios éticos claros, evitando vieses e protegendo os direitos humanos.</p>
+            </div>
+            
+            <div class="feature-card">
+                <h3>Inovação Responsável</h3>
+                <p>Promover avanços tecnológicos que resolvam problemas reais, sem criar novos desafios sociais ou ambientais.</p>
+            </div>
+            
+            <div class="feature-card">
+                <h3>Educação e Inclusão</h3>
+                <p>Democratizar o acesso ao conhecimento sobre IA, capacitando pessoas de todas as origens a participar desta revolução tecnológica.</p>
+            </div>
+        </section>
+        
+        <section id="mission-builder" class="mission-builder">
+            <h2>Construa Sua Própria Missão em IA</h2>
+            <p>Use nosso construtor para criar uma declaração de missão personalizada para seu projeto, organização ou iniciativa em IA.</p>
+            
+            <form id="missionForm">
+                <label for="purpose">Qual é o propósito principal da sua iniciativa em IA?</label>
+                <input type="text" id="purpose" placeholder="Ex: melhorar diagnósticos médicos, otimizar cadeias de suprimentos...">
+                
+                <label for="values">Quais valores são mais importantes para você? (separados por vírgulas)</label>
+                <input type="text" id="values" placeholder="Ex: transparência, equidade, privacidade, inovação...">
+                
+                <label for="impact">Que impacto você deseja criar?</label>
+                <textarea id="impact" rows="3" placeholder="Ex: reduzir desigualdades, proteger o meio ambiente..."></textarea>
+                
+                <button type="button" class="cta-button" onclick="generateMission()">Gerar Missão</button>
+            </form>
+            
+            <div id="generatedMission" class="generated-mission" style="display: none;">
+                <h3>Sua Missão em IA:</h3>
+                <p id="missionText"></p>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <div class="container">
+            <p>© 2023 Missão IA - Todos os direitos reservados</p>
+            <p>Juntos, podemos moldar o futuro da Inteligência Artificial para o benefício de todos.</p>
+        </div>
+    </footer>
+    
+    <script>
+        function generateMission() {
+            const purpose = document.getElementById('purpose').value;
+            const values = document.getElementById('values').value.split(',').map(v => v.trim());
+            const impact = document.getElementById('impact').value;
+            
+            if (!purpose || values.length === 0 || !impact) {
+                alert('Por favor, preencha todos os campos!');
+                return;
+            }
+            
+            // Format values list
+            let valuesText = '';
+            if (values.length === 1) {
+                valuesText = values[0];
+            } else if (values.length === 2) {
+                valuesText = values.join(' e ');
+            } else {
+                valuesText = values.slice(0, -1).join(', ') + ' e ' + values[values.length - 1];
+            }
+            
+            // Generate mission statement
+            const mission = `"${purpose[0].toUpperCase() + purpose.slice(1)} ${purpose.endsWith('r') ? 'com' : 'com'} ` +
+                           `${valuesText}, ${impact[0].toLowerCase() + impact.slice(1)}${!impact.endsWith('.') ? '.' : ''}"`;
+            
+            document.getElementById('missionText').textContent = mission;
+            document.getElementById('generatedMission').style.display = 'block';
+            
+            // Scroll to the generated mission
+            document.getElementById('generatedMission').scrollIntoView({ behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
